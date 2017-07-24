@@ -23,4 +23,11 @@ override-map.2 = all-left,all-right
 ```
 ## Internal PCI audio chip
 By default this is set to SPDIF out, and no sound gets through to the speakers.
-
+To find the card id:
+```
+pacmd list-cards
+```
+To select the correct profile:
+```
+pacmd set-card-profile <idx> output:analog-stereo
+```

@@ -1,6 +1,6 @@
 Discord actually works really well,
-except they always seem to miss a single dependency:
+except they always seem to miss some dependencies:
 
-I once needed to install `libcxx`.
+It didn't depends on `libXss`, the X screensaver, provided by `libXScrnSaver`.
 
-Another installation only required `libXss`, the X screensaver, provided by `libXScrnSaver`.
+If the application runs, but shows a blank screen, it might need `libcxx` to be installed.

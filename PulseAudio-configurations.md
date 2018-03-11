@@ -31,3 +31,12 @@ To select the correct profile:
 ```
 pacmd set-card-profile <idx> output:analog-stereo
 ```
+## Alternative
+After doing a clean install of fedora 28, this solution keeps resetting after reboots, so, a more permanent fix is to append:
+```
+set-card-profile 2 output:analog-stereo
+```
+To the file:
+```
+/etc/pulse/default.pa
+```

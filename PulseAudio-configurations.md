@@ -22,7 +22,8 @@ override-map.1 = all
 override-map.2 = all-left,all-right
 ```
 ## Internal PCI audio chip
-By default this is set to SPDIF out, and no sound gets through to the speakers.
+By default the profile for this chip is set to SPDIF out, and no sound gets through to my analog stereo speakerset.
+### Fix using pacmd
 To find the card id:
 ```
 pacmd list-cards
@@ -31,8 +32,8 @@ To select the correct profile:
 ```
 pacmd set-card-profile <idx> output:analog-stereo
 ```
-### Alternative
-After doing a clean install of fedora 28, this solution keeps resetting after reboots, so, a more permanent fix is to append:
+### Fix using default.pa
+After doing a clean install of fedora 28, this solution keeps resetting after reboots. A more permanent fix is to append:
 ```
 set-card-profile 2 output:analog-stereo
 ```

@@ -35,7 +35,7 @@ pacmd set-card-profile <idx> output:analog-stereo
 ### Fix using default.pa
 After doing a clean install of fedora 28, this solution keeps resetting after reboots. A more permanent fix is to append:
 ```
-set-card-profile 2 output:analog-stereo
+set-card-profile <idx> output:analog-stereo
 ```
 To the file:
 ```

@@ -10,3 +10,4 @@ Atom can use GIO instead, by exporting:
 ELECTRON_TRASH=gio
 ```
 Set this in ```.bash_profile```.
+Remember to log out and back in to refresh the bash profile
